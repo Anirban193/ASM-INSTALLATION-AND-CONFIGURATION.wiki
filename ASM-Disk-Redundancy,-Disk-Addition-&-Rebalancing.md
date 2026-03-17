@@ -1,5 +1,5 @@
 # # Introduction to ASM Disk Management
-ASM manages storage using:
+### ASM manages storage using:
 
 ### ### * * Disk Groups
 ### ### * * ASM Disks
